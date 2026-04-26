@@ -1,0 +1,14 @@
+C:\workspace\table-multiplication\bin\Debug\net10.0\table-multiplication.exe
+C:\workspace\table-multiplication\bin\Debug\net10.0\table-multiplication.deps.json
+C:\workspace\table-multiplication\bin\Debug\net10.0\table-multiplication.runtimeconfig.json
+C:\workspace\table-multiplication\bin\Debug\net10.0\table-multiplication.dll
+C:\workspace\table-multiplication\bin\Debug\net10.0\table-multiplication.pdb
+C:\workspace\table-multiplication\obj\Debug\net10.0\table-multiplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\workspace\table-multiplication\obj\Debug\net10.0\table-multiplication.AssemblyInfoInputs.cache
+C:\workspace\table-multiplication\obj\Debug\net10.0\table-multiplication.AssemblyInfo.cs
+C:\workspace\table-multiplication\obj\Debug\net10.0\table-multiplication.csproj.CoreCompileInputs.cache
+C:\workspace\table-multiplication\obj\Debug\net10.0\table-multiplication.dll
+C:\workspace\table-multiplication\obj\Debug\net10.0\refint\table-multiplication.dll
+C:\workspace\table-multiplication\obj\Debug\net10.0\table-multiplication.pdb
+C:\workspace\table-multiplication\obj\Debug\net10.0\table-multiplication.genruntimeconfig.cache
+C:\workspace\table-multiplication\obj\Debug\net10.0\ref\table-multiplication.dll
